@@ -1,1 +1,25 @@
-(filter_closure_abc123.groovy)
+(random_d7572bda.txt matches the pattern of a temporary/random file that should be ignored)
+
+```
+# Temporary files
+random_*.txt
+*.tmp
+*.temp
+
+# Swap files
+*~
+*.swp
+*.swo
+
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Logs
+*.log
+```
