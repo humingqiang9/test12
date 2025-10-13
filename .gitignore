@@ -1,25 +1,3 @@
-```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
+Nothing should be ignored in this case, as the added files are all source code files (.py) and an image file (.jpg), which should not be added to .gitignore according to the rules. There are no build artifacts, dependencies, or temporary files in the changes.
 
-# Dependencies
-ebin/
-deps/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Therefore, the output is empty.
