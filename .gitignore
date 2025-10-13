@@ -5,28 +5,46 @@
 *.out
 
 # Dependencies
-vendor/
+build/
+dist/
+target/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# OS generated files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+
+# Node.js
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
