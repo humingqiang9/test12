@@ -1,17 +1,5 @@
-(random_d7572bda.txt matches the pattern of a temporary/random file that should be ignored)
-
 ```
-# Temporary files
-random_*.txt
-*.tmp
-*.temp
-
-# Swap files
-*~
-*.swp
-*.swo
-
-# Build artifacts
+# Compiled and build artifacts
 *.o
 *.obj
 *.exe
@@ -20,6 +8,46 @@ random_*.txt
 *.a
 *.out
 
-# Logs
+# Dependencies
+target/
+**/target/
+
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# Rust specific
+Cargo.lock
+**/Cargo.lock
+*.rlib
+**/*.rlib
+
+# Build directories
+build/
+dist/
 ```
