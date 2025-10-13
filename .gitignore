@@ -1,5 +1,5 @@
-(server_abc123.js is a source file, not a build artifact, dependency, or temp file - no ignores needed)
+(ts is a source code file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-```javascript
+```ts
 
 ```
