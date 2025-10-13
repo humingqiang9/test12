@@ -1,3 +1,30 @@
-deployment.yaml is a source/config file, so no ignores needed.
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
 
-(empty)
+# Dependencies
+cpanfile/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.nyc_output/
+```
