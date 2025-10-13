@@ -1,19 +1,23 @@
 ```
-# CI/CD
-.github/
+# Executables
+find_max
 
-# Environment
-.env
-.env.local
-.env.*
+# Output files
+*.txt
 
-# Logs
-*.log
+# Compiled files
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Temp files
-*.tmp
-*.swp
-*.swo
+# Build directories
+build/
+dist/
+target/
 
 # Dependencies
 node_modules/
@@ -22,29 +26,26 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-dist/
-build/
-target/
 .gradle/
+julia-*/
+zig*/
 
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# System
+# System files
 .DS_Store
 Thumbs.db
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
 
 # Coverage
 coverage/
