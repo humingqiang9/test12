@@ -5,10 +5,10 @@ __pycache__/
 *.o
 *.obj
 *.class
-*.exe
 *.dll
 *.so
 *.a
+*.exe
 *.out
 
 # Dependencies
@@ -23,7 +23,29 @@ venv/
 dist/
 build/
 target/
-.gradle/
+*.jar
+*.war
+*.zip
+*.tar.gz
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Python specific
 *.pyc
@@ -32,43 +54,86 @@ __pycache__/
 *.pyd
 .Python
 *.so
-.Python
 *.egg-info/
 .eggs/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
 
-# JavaScript/Node
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# JavaScript/Node specific
 node_modules/
-dist/
-build/
-.npm
-.yarn
-
-# Logs
-*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+*.min.js
+*.map
 
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
 
-# System
-.DS_Store
-Thumbs.db
+# C/C++ specific
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.dSYM/
+*.dylib
 
-# Compressed files
+# Go specific
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+vendor/
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage/
+ InstalledFiles
+*.gemspec
+.rubocop.yml
+.ruby-version
+
+# Rust specific
+target/
+Cargo.lock
+*.so
+*.dylib
+*.dll
+
+# .NET specific
+*.dll
+*.exe
+*.pdb
+*.user
+*.aps
+*.ncb
+*.opt
+*.plg
+*.bak
+*.cache
+*.ilk
+*.log
+*.iobj
+*.ipdb
+*.obj
+*.o
+.vs/
+bin/
+obj/
+
+# Compression
 *.zip
 *.gz
 *.tar
@@ -91,4 +156,393 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Julia specific
+.julia/
+*.ji
+*.ji.bak
+*.jl.cov
+*.jl.info
+.coverage/
+Project.toml.bak
+Manifest.toml.bak
+
+# Zig specific
+zig-cache/
+zig-out/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PlatformIO
+.platformio/
+pioenvs/
+piolib/
+
+# Arduino
+*.hex
+*.bin
+*.elf
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+cmake-build-*/
+compile_commands.json
+
+# Qt
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+Makefile*
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.idx
+*.ind
+*.lof
+*.lot
+*.out
+*.toc
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.class
+*.glo
+*.ist
+*.acn
+*.acr
+*.alg
+*.glg
+*.gls
+*.tmp
+*.ptc
+*.run.xml
+
+# Android
+*.iml
+.gradle/
+local.properties
+.pro
+.cxx/
+.externalNativeBuild/
+.cmake/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.pbxuser
+*.perspectivev3
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+project.xcworkspace/
+xcuserdata/
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+ipch/
+obj/
+*.VC.db
+*.VC.VC.opendb
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+*.VC.opendb
+*.VC.opendb-shm
+*.VC.opendb-wal
+
+# CodeLite
+*.project
+*.workspace
+*.user
+.codelite/
+.svn/
+*.layout
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+*.tmp
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+syntax/
+*.un~
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+*.el.bak
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+.gradle/
+.externalToolBuilders/
+*.launch
+.cproject
+.project
+.pydevproject
+
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp
+*.workspace
+*.layout
+
+# Dev-C++
+*.dev
+
+# Kate
+*.kate-swp
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+
+# CLion
+cmake-build-*/
+
+# RubyMine
+*.rproj.user/
+*.rbx/
+*.rbc
+*.ruby-version
+.bundle/
+.Gemfile.lock
+
+# WebStorm
+*.webstorm/
+*.iml
+*.iws
+*.idea/
+
+# PhpStorm
+*.iml
+*.iws
+*.idea/
+
+# PyCharm
+*.iml
+*.iws
+*.idea/
+
+# Android Studio
+*.iml
+*.iws
+*.idea/
+captures/
+*.keystore
+*.jks
+
+# AppCode
+*.iml
+*.iws
+*.idea/
+
+# CLion
+*.iml
+*.iws
+*.idea/
+
+# GoLand
+*.iml
+*.iws
+*.idea/
+
+# DataGrip
+*.iml
+*.iws
+*.idea/
+
+# PhpStorm
+*.iml
+*.iws
+*.idea/
+
+# PyCharm
+*.iml
+*.iws
+*.idea/
+
+# Rider
+*.iml
+*.iws
+*.idea/
+*.sln.DotSettings
+*.DotSettings.user
+*.userprefs
+
+# RubyMine
+*.iml
+*.iws
+*.idea/
+
+# WebStorm
+*.iml
+*.iws
+*.idea/
+
+# Julia
+.julia/
+*.ji
+*.ji.bak
+*.jl.cov
+*.jl.info
+.coverage/
+Project.toml.bak
+Manifest.toml.bak
+
+# Zig
+zig-cache/
+zig-out/
+
+# Generated files
+gen/
+generated/
+out/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+
+# Cache directories
+.cache/
+__pycache__/
+*.cache
+*.swp
+*.swo
+
+# Configuration files
+.config/
+*.ini
+*.cfg
+*.conf
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Database
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Docker
+.dockerignore
+.docker/
+*.docker
+
+# Git
+.git/
+!.gitignore
+
+# Temporary files
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Package manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bower_components/
+jspm_packages/
+web_modules/
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
