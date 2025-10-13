@@ -1,1 +1,1 @@
-Nothing should be ignored since the added files are Python source files (.py) which are source code and should be tracked in version control.
+Nothing needs to be added to .gitignore for this change list. The added file `test_workflow.yml` is a source/config file that should be tracked in version control.
