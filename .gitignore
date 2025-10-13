@@ -1,1 +1,4 @@
-Nothing to ignore - the change list contains only a source code file (.java) without any build artifacts, dependencies, or temporary files.
+```
+# No build artifacts, dependencies, or temp files detected in changes
+# Only Makefile added, which is a source/config file
+```
