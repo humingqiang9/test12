@@ -1,4 +1,3 @@
-```
-# GraphQL schema files
-schema.graphql
-```
+(config.xml is a source/config file, so no ignores needed)
+
+(empty — output nothing)
