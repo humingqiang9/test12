@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes, as only a Python source file (`tf_linear_model_42.py`) was added without any build artifacts, dependencies, or temporary files.
+Nothing should be ignored based on the provided file changes. The added file `check_disk_usage.sh` is a shell script source file that should be tracked in version control.
