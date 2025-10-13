@@ -1,4 +1,10 @@
-```toml
-# Configuration
-app_config.toml
+```
+# R plots and generated images
+Rplots.pdf
+*.png
+
+# R environment and cache
+.Rhistory
+.RData
+.Rproj.user/
 ```
