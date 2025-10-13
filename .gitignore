@@ -1,13 +1,46 @@
 ```
-# VBA specific ignores
-*.vba.bak
-*.vba~
+# Scala build artifacts
+scala3-3.3.3/
+scala3.tar.gz
 
-# Editor/IDE files
-*.swp
-*.swo
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Dependencies
+lib/
+
+# Scala/Java build directories
+target/
+build/
+dist/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Temporary files
 *.tmp
-
-# Logs
+*.temp
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python artifacts (if any mixed projects)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 ```
