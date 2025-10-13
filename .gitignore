@@ -1,5 +1,25 @@
-(book_data.json is a source data file, not a build artifact, dependency, or temp file - no ignores needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.o.d
+*.out
 
-```json
+# Dependencies
+lib/
+obj/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
