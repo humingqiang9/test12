@@ -1,1 +1,1 @@
-Nothing should be ignored in this case, as the added files are Python source code files (.py) which are not build artifacts, dependencies, or temporary files.
+Nothing should be ignored in this case, as the only added file is a source code file (.vba) without any build artifacts, dependencies, or temporary files in the changes.
