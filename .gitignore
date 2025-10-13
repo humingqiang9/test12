@@ -1,4 +1,7 @@
 ```
-# GraphQL schema files
-schema.graphql
+# Executables
+find_max
+
+# Generated result files
+max_result_*.txt
 ```
