@@ -1,20 +1,26 @@
 ```
-# R build artifacts and temp files
-*.Rproj.user/
-*.Rhistory
-*.RData
-*.rds
-*.rda
-.Rproj.user/
-.Rhistory
-.RData
-.Rapp.history
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.exe
 
-# Output files
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.pdf
-*.svg
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
