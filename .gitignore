@@ -1,3 +1,14 @@
-(filter_closure_abc123.groovy is a source code file, so it should not be added to .gitignore)
+```
+# VBA compiled files
+*.bas~
 
-(empty — output nothing)
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
