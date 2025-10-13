@@ -1,34 +1,37 @@
-```julia
-# Julia-specific ignores
-*.jl.c
-*.jl.so
-*.jl.dylib
-*.jl.dll
-*.ji
-*.jls
-
-# Build artifacts
-build/
-dist/
-lib/
-deps/
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Dependencies
-.julia/
-Pkg3/
-Pkg3-dev/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.dll
+*.so
+*.out
+*.test
+*.prof
+cover.out
+coverage/
 ```
