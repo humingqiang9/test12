@@ -1,25 +1,5 @@
-```
-# PowerShell session files
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
+(person_class.rb is a source file, so no .gitignore rules needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```ruby
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
