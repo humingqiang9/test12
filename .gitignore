@@ -1,1 +1,4 @@
-Nothing should be ignored since only a Ruby source file (factorial_calculator.rb) was added without any build artifacts, dependencies, or temporary files.
+(book_data.xml is a source/data file, not a build artifact, dependency, or temp file - so no ignores needed)
+
+```(empty)
+```
