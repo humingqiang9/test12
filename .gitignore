@@ -1,18 +1,34 @@
 ```
 # Compiled and build artifacts
-*.ji
-*.o
-*.obj
+*.pyc
+__pycache__/
 
 # Dependencies
-julia-*/
-.JuliaProject
-.JuliaLocalPreferences
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
 
 # Editors
-.julia/
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
 ```
