@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file `lambda_func_9a2b4e.py` is a source code file that should be tracked in version control.
+```
+#Temp files
+*.tmp
+tmp*/
+```
