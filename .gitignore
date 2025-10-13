@@ -1,44 +1,46 @@
 ```
-# Executables
-mult_table_12653
-
-# Nim build artifacts
-*.nim.c
-*.nim.cpp
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
 *.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
 *.a
+*.so
+*.exe
 
-# Dependencies
-.nimble/
-nimcache/
+# OCaml dependency directories
+_dbuild/
+.opam/
+esy.lock/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build directories
+build/
+_dist/
+/_build/
+/_opam/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
+# System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+_coverage/
+```
+
+Wait, let me reconsider. The only file added is `factorial.ml` which is a source file. There are no build artifacts, dependency directories, or temporary files in the change list that match the ignore patterns. The file changes contain only source code.
+
+```
+
 ```
