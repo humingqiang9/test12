@@ -1,10 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration backups/templates
-*config_template*
-*settings_*.toml
-```
+(lambda_function_2f8a4b1e.py is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
