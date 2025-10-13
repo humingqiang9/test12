@@ -1,37 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(book_data.json is a source data file, not a build artifact, dependency, or temp file - no ignores needed)
 
-# Dependencies
-.julia/
-*.julia
-__pycache__/
-*.pyc
-*.pyo
+```json
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
 ```
