@@ -1,13 +1,28 @@
 ```
+# Gradle
+.gradle/
+build/
+.libs/
+!gradle.properties
+
 # Dependencies
 node_modules/
+vendor/
 
-# Editor/IDE files
-.vscode/
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.tar.gz
+
+# IDE
 .idea/
+.vscode/
 *.swp
 *.swo
-*.tmp
 
 # Logs
 *.log
@@ -17,18 +32,12 @@ node_modules/
 .env.local
 *.env.*
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Build outputs
-dist/
-build/
-*.out
-
-# OS generated files
+# System
 .DS_Store
 Thumbs.db
 ```
