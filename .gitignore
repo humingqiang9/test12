@@ -1,1 +1,35 @@
-Nothing should be ignored based on the provided file changes. The added file `check_disk_usage.sh` is a shell script source file that should be tracked in version control.
+```
+# Ruby specific
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Environment
+.env
+.env.local
+.env.
+
+# Dependencies
+vendor/bundle/
+.bundle/
+
+# Logs
+*.log
+
+# System
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+```
