@@ -1,71 +1,50 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-dist/
-build/
-lib/
-out/
-coverage/
+# GraphQL operation files
+*.graphql
 
-# Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
+# Temporary/operation files
 *.tmp
-*.swp
+*.temp
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 .env.*
 
-# Editors
+# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Python (if applicable)
+# Dependency directories
+node_modules/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.nox/
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
 *.so
-*.a
-*.out
+*.egg-info/
+dist/
+build/
 target/
-.gradle/
-.cargo/
-Cargo.lock
+.venv/
+venv/
+.envrc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+*.coverage
 
 # Compressed files
 *.zip
