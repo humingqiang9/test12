@@ -1,1 +1,34 @@
-(random_form_handler.php is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```julia
+# Julia-specific ignores
+*.jl.c
+*.jl.so
+*.jl.dylib
+*.jl.dll
+*.ji
+*.jls
+
+# Build artifacts
+build/
+dist/
+lib/
+deps/
+
+# Dependencies
+.julia/
+Pkg3/
+Pkg3-dev/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+```
