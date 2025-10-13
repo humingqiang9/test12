@@ -5,23 +5,43 @@
 *.out
 
 # Dependencies
-.Packages/
-*.swiftpm/
-build/
+julia-*/
+*.julia/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.snoop
+*.mem
 
 # System files
 .DS_Store
