@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the added files ('81uq3h4eoo.py', 'random_filename.txt') are source/config files and not build artifacts, dependencies, or temp files.
+```
+# GraphQL schema files
+schema.graphql
+```
