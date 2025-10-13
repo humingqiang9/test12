@@ -1,4 +1,3 @@
 ```
-# PowerShell/Windows specific
-*.ps1
+test_reverse_string_random.py
 ```
