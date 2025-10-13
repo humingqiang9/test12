@@ -1,0 +1,8 @@
+function add(a, b) {
+  return a + b;
+}
+
+// Example usage:
+// console.log(add(2, 3)); // Outputs: 5
+
+module.exports = add;
