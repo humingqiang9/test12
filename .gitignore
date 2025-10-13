@@ -1,35 +1,39 @@
 ```
-# Ruby specific
-*.gem
-*.rbc
-coverage/
-InstalledFiles
-pkg/
-spec/reports/
-test/tmp/
-test/version_tmp/
-tmp/
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+build/
+dist/
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
-.env.
+.env.*
 
-# Dependencies
-vendor/bundle/
-.bundle/
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Logs
-*.log
-
-# System
+# System files
 .DS_Store
 Thumbs.db
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
 ```
