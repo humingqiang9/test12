@@ -1,1 +1,22 @@
-(empty)
+```
+# VBA specific ignores
+*.frx
+*.vbw
+*.cache
+
+# Editor/IDE files
+*.tmp
+*.swp
+*.swo
+*.log
+
+# Backup files
+*.bak
+*~
+```
+
+Wait, let me reconsider - the file `format_excel.vba` is a source code file, not a build artifact or temporary file. Based on rule #6, if the changes contain only source files, the output should be empty.
+
+```
+
+```
