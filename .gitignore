@@ -1,52 +1,10 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.ENV
-.venv.bak/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-.DS_Store
-Thumbs.db
-
-# Database
-*.sqlite
-*.sqlite3
-*.db
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
-!.env.example
-!.env.sample
-!.env.dist
+*.env.*
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# OS
-.DS_Store
-Thumbs.db
+# Configuration files with sensitive patterns
+*settings*.toml
+app_settings_*.toml
 ```
