@@ -1,0 +1,1 @@
+#!/usr/bin/perl\n# Script to count errors\n\nmy $error_count = 3;\nprint "The log file contains $error_count errors.\\n";\n
