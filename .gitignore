@@ -1,1 +1,3 @@
-Nothing should be ignored in this case, as the added files ('81uq3h4eoo.py', 'random_filename.txt') are source/config files and not build artifacts, dependencies, or temp files.
+(check_disk_usage.sh is a shell script file, which is a source code file, so no need to add to .gitignore)
+
+(empty — output nothing)
