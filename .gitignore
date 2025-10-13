@@ -1,1 +1,24 @@
-Nothing should be ignored in this case, as the added files are Python source code files (.py) which are not build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+
+# Dependencies
+.julia/
+.julia_packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
