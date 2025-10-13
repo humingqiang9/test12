@@ -1,4 +1,8 @@
 ```
-# GraphQL schema files
-schema.graphql
+# Ada build artifacts
+*.o
+*.ali
+*.adb~
+*.ads~
+obj/
 ```
