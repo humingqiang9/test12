@@ -1,3 +1,18 @@
-(ansible_copy_task.yml is a source/config file, so no ignores needed)
+```
+# R build artifacts
+*.pdf
+*.png
 
-(empty - output nothing)
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
