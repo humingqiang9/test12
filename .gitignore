@@ -1,1 +1,25 @@
-(my_django_app/views_02f6dbd2.py appears to be a source code file, not a build artifact, dependency, or temp file, so no .gitignore rules are needed)
+```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Dependencies
+ebin/
+deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+```
