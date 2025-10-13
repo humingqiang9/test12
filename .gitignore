@@ -1,4 +1,1 @@
-```
-# SQL output files
-sql_outputs/
-```
+Nothing should be ignored in this case, as the added file `get_current_user_info.ps1` is a PowerShell script file (source code) and not a build artifact, dependency, or temporary file. Since there are no files that match the ignore patterns, the .gitignore should remain empty.
