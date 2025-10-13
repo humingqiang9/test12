@@ -1,31 +1,16 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
 dist/
 build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+
+# Dependencies
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
 
 # Environment
 .env
@@ -36,18 +21,7 @@ target/
 .vscode/
 .idea/
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
-
-# Temp files
-*_tmp_*/
-tmp/
-_temp_/
-
-# Nim specific
-nimcache/
-*.nimble
-*.nims
-*.cfg
 ```
