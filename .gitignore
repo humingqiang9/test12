@@ -1,1 +1,17 @@
-Nothing to ignore - the added file is a source code file (.lua) which should be tracked in version control.
+```
+# R plots and generated images
+Rplots.pdf
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# R specific
+.Rhistory
+.RData
+.Rproj.user/
+```
