@@ -1,37 +1,20 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# R build artifacts and temp files
+*.Rproj.user/
+*.Rhistory
+*.RData
+*.rds
+*.rda
+.Rproj.user/
+.Rhistory
+.RData
+.Rapp.history
 
-# Dependencies
-.julia/
-*.julia
-__pycache__/
-*.pyc
-*.pyo
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
+# Output files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.svg
 ```
