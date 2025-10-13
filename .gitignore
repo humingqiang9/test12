@@ -1,55 +1,18 @@
 ```
-# CI/CD
-.github/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.julia/
-zig*/
-target/
-.gradle/
-
-# Build artifacts
-dist/
-build/
-*.pyc
-*.class
+# Compiled and build artifacts
+*.ji
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Dependencies
+julia-*/
+.JuliaProject
+.JuliaLocalPreferences
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Editors
-.vscode/
-.idea/
-
-# System
-.DS_Store
-Thumbs.db
+.julia/
 ```
