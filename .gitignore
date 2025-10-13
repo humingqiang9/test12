@@ -1,43 +1,20 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.zig
+zig-cache/
+zig-out/
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.zig-cache/
+zig-cache/
+zig-out/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.egg
-*.egg-info/
-MANIFEST
-.coverage
-htmlcov/
-.coverage.*
-
-# System files
-.DS_Store
-Thumbs.db
 ```
