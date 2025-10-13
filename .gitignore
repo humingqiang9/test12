@@ -1,1 +1,13 @@
-(empty)
+```r
+# R-specific ignores
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
+*~ 
+.*.swp
+*.un~
+.DS_Store
+```
