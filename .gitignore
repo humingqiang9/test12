@@ -1,8 +1,4 @@
 ```
-# Ada build artifacts
-*.o
-*.ali
-*.adb~
-*.ads~
-obj/
+# Compiled and build artifacts
+*.ex
 ```
