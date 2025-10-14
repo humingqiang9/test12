@@ -1,25 +1,7 @@
 ```
-# Zig compiler distribution
-zig-linux-x86_64-*/**
-
-# Dependencies and build artifacts
-node_modules/
-**/node_modules/
-venv/
-**/venv/
-.env
-.env.local
-.env.*
-build/
-**/build/
-dist/
-**/dist/
-target/
-**/target/
-.gradle/
-**/.gradle/
-
-# Compiled files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
 *.exe
@@ -27,30 +9,43 @@ target/
 *.so
 *.a
 *.out
-*.pyc
-__pycache__/
-**/__pycache__/
 
-# Editor/IDE files
-.vscode/
-**/.vscode/
-.idea/
-**/.idea/
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
-*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
-*.log
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-.mypy_cache/
-**/.mypy_cache/
-.pytest_cache/
-**/.pytest_cache/
 
 # Compressed files
 *.zip
