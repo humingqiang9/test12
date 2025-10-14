@@ -1,13 +1,5 @@
-```
-# VBA files
-*.vba
+(scrape_titles.py is a source file, so no ignores needed)
 
-# Backup files
-*~
+```python
 
-# Temporary files
-*.tmp
-*.temp
-*.bak
-*.~*
 ```
