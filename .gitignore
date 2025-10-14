@@ -1,20 +1,41 @@
-```
-# R build artifacts and temp files
-*.Rproj.user/
-*.Rhistory
-*.RData
-*.rds
-*.rda
-.Rproj.user/
-.Rhistory
-.RData
-.Rapp.history
+```typescript
+// Order ID specific files (if they follow a pattern)
+OrderStatus_*.ts
 
-# Output files
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.pdf
-*.svg
+// TypeScript build artifacts
+*.js
+*.js.map
+*.d.ts
+
+// Node.js dependencies
+node_modules/
+
+// Environment and config
+.env
+.env.local
+.env.*
+
+// Logs
+*.log
+
+// Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+// OS generated files
+.DS_Store
+Thumbs.db
+
+// Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+
+// Build and distribution
+dist/
+build/
+target/
 ```
