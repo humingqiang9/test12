@@ -1,33 +1,32 @@
 ```
-# Configuration and compose files
-*.env
-*.env.local
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
 *.env.*
 
-# Docker
-.dockerenv
-Dockerfile*
-docker-compose*
-!docker-compose_2025.yaml
+# Editors
+.vscode/
+.idea/
 
-# Logs
-*.log
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Temporary files
-*.tmp
-*.temp
-*~
-.swp
-.swo
-
-# OS generated files
+# Distribution / packaging
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-.Trashes
-*.nib
-.vagrant/
-.vagrant
 ```
