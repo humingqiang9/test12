@@ -1,16 +1,14 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.nqp
 
 # Dependencies
-target/
-**/target/
+local/
+lib/
 
 # Logs and temp files
 *.log
@@ -25,29 +23,4 @@ target/
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-.Python
-*.egg-info/
-.eggs/
-
-# Rust specific
-Cargo.lock
-**/Cargo.lock
-*.rlib
-**/*.rlib
-
-# Build directories
-build/
-dist/
 ```
