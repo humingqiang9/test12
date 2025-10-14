@@ -1,3 +1,23 @@
-(todo_list_20251015.md is a markdown file, which is a source/config file, so no .gitignore content needed)
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-(empty - output nothing)
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
