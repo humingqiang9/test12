@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes, as only a source code file (`basic_array_ops.jl`) was added without any build artifacts, dependencies, or temporary files.
+(numbers_loop.f90 is a source code file, so no .gitignore rules needed)
