@@ -1,0 +1,7 @@
+<h1>Данные с API</h1>
+<div *ngIf="data; else noData">
+  <pre>{{ data | json }}</pre>
+</div>
+<ng-template #noData>
+  <p>Загрузка...</p>
+</ng-template>
