@@ -1,37 +1,19 @@
 ```
 # Compiled and build artifacts
-*.fsi
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.obj
-*.lib
-*.so
-*.dylib
-*.a
-
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-*.userprefs
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
-
-# OS
-.DS_Store
-Thumbs.db
 ```
