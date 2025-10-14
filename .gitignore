@@ -1,6 +1,32 @@
-(random_script_1760383297.groovy matches the pattern of a temporary/random script file that should be ignored)
-
 ```
-# Temporary/random script files
-random_script_*.groovy
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
 ```
