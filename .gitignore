@@ -1,5 +1,5 @@
-(book_data.json is a source data file, not a build artifact, dependency, or temp file - no ignores needed)
+(focus_directive_vfr391.vue is a source code file, not a build artifact or temporary file, so no .gitignore rules are needed)
 
-```json
+```gitignore
 
 ```
