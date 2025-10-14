@@ -1,25 +1,60 @@
 ```
-#Compiled and build artifacts
-*.ji
-*.o
+# Build artifacts
+*.dll
+*.exe
 *.obj
+*.lib
+*.so
+*.a
+*.o
+*.out
 
-#Dependencies
-julia-*/
-.julia/
+# Unity specific
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.unitypackage
+*.userprefs
+*.sln
+*.csproj
+*.pidb
+*.user
+*.userosscache
+*.suo
+*.booproj
+*.svd
+*.pdb
+*.opendive
+*.VC.db
+*.VC.VC.opendive
 
-#Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
-#Environment
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-#Editors
+# Editor/IDE
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```
-julia-1.9.4-linux-x86_64.tar.gz
