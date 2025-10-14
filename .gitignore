@@ -1,31 +1,28 @@
 ```
-# Lua build artifacts and temp files
-*.luac
-*.lua~
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Project specific
-a45b4f02-c958-474e-9483-760cfba64b47.lua
-
-# General temp files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
