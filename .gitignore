@@ -1,19 +1,18 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+*.swiftmodule
+*.swiftdoc
+*.swo
+*.swp
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+Pods/
+Carthage/
+.build/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
@@ -23,56 +22,13 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.egg
-
-# Prolog specific (if this is a Prolog project based on the .pl file)
-*.qlf
-*.lq4
-*.lq8
-*.lq9
-*.lqa
-*.lqb
-*.lqc
-*.lqd
-*.lqe
-*.lqf
-*.lqg
-*.lqh
-*.lqi
-*.lqj
-*.lqk
-*.lql
-*.lqm
-*.lqn
-*.lqo
-*.lqp
-*.lqq
-*.lqr
-*.lqs
-*.lqt
-*.lqu
-*.lqv
-*.lqw
-*.lqx
-*.lqy
-*.lqz
+# iOS/Mac specific
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.plist
+*.lproj/
 ```
