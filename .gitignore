@@ -1,45 +1,40 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
-
-# Dependencies
-.venv/
-venv/
+# Vue.js/JavaScript project
 node_modules/
 dist/
 build/
-*.egg-info/
+.nuxt/
+.next/
+.vuepress/dist/
 
-# Logs and temp files
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python-environment
+
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+!.env.example
 
-# Editors
+# Editor
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python specific
-*.py[cod]
-*$py.class
-*.so
-.Python
-*.pyc
-.pytest_cache/
-.mypy_cache/
-.coverage
-coverage/
-
-# OS generated files
+# OS
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
