@@ -1,41 +1,39 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Executables
+sort_array_42
+*.exe
+*.out
+
+# Compiled files
 *.o
 *.obj
 *.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+*.pyc
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-.env.*
+__pycache__/
 
 # Build directories
-dist/
 build/
+dist/
 target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # System files
 .DS_Store
@@ -49,6 +47,9 @@ htmlcov/
 # Python specific
 .mypy_cache/
 .pytest_cache/
+
+# Gradle
+.gradle/
 
 # Compressed files
 *.zip
