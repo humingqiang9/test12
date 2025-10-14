@@ -1,1 +1,23 @@
-(empty)
+```
+# VBA specific ignores
+*.frx
+*.vbw
+*.cache
+
+# Editor/IDE files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Backup files
+*~
+#*#
+```
