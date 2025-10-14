@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.groovy) without any build artifacts, dependencies, or temporary files.
+Nothing should be ignored based on the provided file changes. The added file `word_freq.pl` is a Perl source code file, which should not be ignored.
