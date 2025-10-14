@@ -1,12 +1,1 @@
-```
-# Shell script backups
-*backup_script_*.sh
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-```
+Nothing should be ignored since the added files are Python source files (.py) which are source code and not build artifacts, dependencies, or temporary files.
