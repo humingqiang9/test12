@@ -1,1 +1,31 @@
-Nothing should be ignored in this case, as the added files are Python source code files (.py) which are not build artifacts, dependencies, or temporary files.
+```
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
+
+# Dependencies
+library/
+lib/
+libs/
+
+# Build artifacts
+*.so
+*.o
+*.dll
+*.dylib
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Environment
+.Renviron
+.Rprofile
+```
