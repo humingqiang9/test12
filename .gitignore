@@ -1,3 +1,24 @@
-Nothing should be ignored in this case, as the added file `connect_db.php` is a source code file that should be tracked in version control. The change list contains only a PHP source file without any build artifacts, dependencies, or temporary files that would warrant adding ignore rules.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 
-Therefore, the output is empty.
+# Dependencies
+lib/
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
