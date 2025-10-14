@@ -1,39 +1,25 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rprofile.swp
-
-# Compiled/build artifacts
+# Compiled and build artifacts
 *.o
-*.so
-*.dll
-*.dylib
-*.a
 *.obj
 *.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Dependencies
-renv/
-packrat/
-vendor/
+# Executable files
+find_max
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+*.temp
 
-# Editors
-.Rhistory
-.RData
-*.Rproj
-.Rproj.user/
-.vscode/
-.idea/
+# Logs
+*.log
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
