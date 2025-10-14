@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-
-# Dependencies
-julia-*/
-.JuliaProject
-.JuliaLocalPreferences
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.julia/
-```
+Nothing should be ignored based on the provided file changes. The added file 'scrape_titles.py' is a source code file that should be tracked in version control.
