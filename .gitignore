@@ -1,41 +1,24 @@
-```typescript
-// Order ID specific files (if they follow a pattern)
-OrderStatus_*.ts
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-// TypeScript build artifacts
-*.js
-*.js.map
-*.d.ts
+# Dependencies
+.crystal/
+lib/
+deps/
 
-// Node.js dependencies
-node_modules/
-
-// Environment and config
-.env
-.env.local
-.env.*
-
-// Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-// Editor files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-// OS generated files
+# System files
 .DS_Store
 Thumbs.db
-
-// Coverage and test reports
-coverage/
-htmlcov/
-*.coverage
-
-// Build and distribution
-dist/
-build/
-target/
 ```
