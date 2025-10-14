@@ -1,1 +1,51 @@
-(lambda_function_2f8a4b1e.py is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Compiled and build artifacts
+*.dll
+*.exe
+*.pdb
+*.obj
+*.o
+*.so
+*.a
+*.class
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+bin/
+obj/
+out/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+.cargo/
+.npm/
+.yarn/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
