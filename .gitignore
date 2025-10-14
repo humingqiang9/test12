@@ -1,5 +1,34 @@
-(person_class.rb is a source file, so no .gitignore rules needed)
+```matlab
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
 
-```ruby
+# Dependencies
+libs/
+dependencies/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# MATLAB specific
+*.fig
+*.mat
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.mexmaca64
+*.p
 ```
