@@ -1,1 +1,54 @@
-Nothing to output - the change list contains only a PHP source file and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Puppet related
+.r10k/
+.puppet-lint.rc
+pkg/
+spec/fixtures/modules/
+spec/fixtures/stdlib/
+
+# Common ignores
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+dist/
+build/
+target/
+.venv/
+venv/
+.env
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+.gradle/
+```
