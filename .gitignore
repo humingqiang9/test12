@@ -1,25 +1,28 @@
 ```
-# Dependencies
-*.pyc
-__pycache__/
+# Elixir specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+deps/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# Build/dist
-dist/
-build/
-*.out
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
