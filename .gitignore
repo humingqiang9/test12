@@ -1,44 +1,27 @@
 ```
-# Executables
-mult_table_12653
-
-# Nim build artifacts
-*.nim.c
-*.nim.cpp
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
 # Dependencies
-.nimble/
-nimcache/
+.dart_tool/
+.packages
 
-# Logs and temp files
+# Build outputs
+build/
+dist/
+
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
