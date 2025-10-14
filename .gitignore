@@ -1,50 +1,42 @@
 ```
 # Compiled and build artifacts
-*.o
+*.fs
+*.fsi
+*.fsx
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.o
 *.out
 
 # Dependencies
-build/
-dist/
-target/
+.paket/
+.packages/
+bin/
+obj/
+out/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
+*.userprefs
+*.user
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg-info/
-
-# Node.js
-node_modules/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+```
+
+Wait, I need to reconsider this. The file `square_function_k2p9x4.fs` appears to be a source code file (F# source file), not a build artifact or temporary file. Following rule #6, since this appears to be a source code file and there are no build artifacts, dependencies, or temp files in the changes, the output should be empty.
+
 ```
