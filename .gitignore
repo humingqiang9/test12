@@ -1,34 +1,40 @@
-```
+```go
 # Compiled and build artifacts
 *.o
 *.obj
-*.hi
-*.chi
-*.chs.h
-*.hie
-*.dump-hi
+*.out
+*.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
-.stack-work/
-.cabal-sandbox/
-cabal-dev/
-dist/
-dist-newstyle/
-*.prof
-*.v11
-*.tix
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-.env.
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System
+.DS_Store
+Thumbs.db
 ```
