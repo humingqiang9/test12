@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `disk_check_script.sh` is a shell script source file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The added file 'matlab_scripts/sine_wave_plot.m' is a source code file that should be tracked in version control.
