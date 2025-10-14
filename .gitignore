@@ -1,31 +1,28 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfbackup
-.terraform/
-.terraform.lock.hcl
+# GraphQL schema files (if generated)
+schema_*.graphql
 
-# Environment files
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*~
-.swp
-.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editor/IDE files
-.vscode/
-.idea/
+# Common compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
