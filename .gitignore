@@ -1,6 +1,41 @@
-(random_script_1760383297.groovy matches the pattern of a temporary/random script file that should be ignored)
-
 ```
-# Temporary/random script files
-random_script_*.groovy
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+
+# Dune build directory
+_build/
+_dbuild/
+
+# OPAM local switch
+.opam/
+
+# Merlin configuration
+.merlin
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
