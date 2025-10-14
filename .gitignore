@@ -1,45 +1,12 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.out
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-*.egg-info/
-
-# Logs and temp files
-*.log
+#Temp files
 *.tmp
 *.swp
+*.swo
 
-# Environment
-.env
-.env.local
-*.env.*
+#PowerShell temp files
+tmp.*.ps1
 
-# Editors
-.vscode/
-.idea/
-
-# Python specific
-*.py[cod]
-*$py.class
-*.so
-.Python
-*.pyc
-.pytest_cache/
-.mypy_cache/
-.coverage
-coverage/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+#Logs
+*.log
 ```
