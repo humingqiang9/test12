@@ -1,10 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files with sensitive patterns
-*settings*.toml
-app_settings_*.toml
-```
+Nothing should be ignored based on the provided file changes, as only a Ruby source file (`factorial_method_12345.rb`) was added without any build artifacts, dependencies, or temporary files.
