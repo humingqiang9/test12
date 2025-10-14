@@ -1,5 +1,1 @@
-(reverse_list.ex is a source code file, so no .gitignore rules needed)
-
-```elixir
-
-```
+Nothing should be ignored based on the provided file changes. The added file `iterate_list.groovy` is a source code file that should be tracked in version control.
