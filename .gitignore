@@ -1,3 +1,15 @@
-(config.xml is a source/config file, so no ignores needed)
-
-(empty — output nothing)
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+*.pdb
+*.dSYM/
+```
