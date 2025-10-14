@@ -1,10 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files with sensitive patterns
-*settings*.toml
-app_settings_*.toml
-```
+Nothing should be ignored based on the provided file changes. The added file `test_dsqtbttx.py` is a source code file that should be tracked in version control.
