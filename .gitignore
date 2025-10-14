@@ -1,4 +1,5 @@
 ```
-# PowerShell/Windows specific
-*.ps1
+# Thrift generated files
+*.thrift.gen-*
+gen-*/
 ```
