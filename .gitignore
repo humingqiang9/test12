@@ -1,5 +1,13 @@
-(button_styles_12345.css is a source file, so no ignores needed)
+```
+# Backup files
+*backup_*.txt
+backup_*.sh
 
-```css
+# Temporary and generated files
+*.tmp
+*.swp
+*.swo
 
+# Logs
+*.log
 ```
