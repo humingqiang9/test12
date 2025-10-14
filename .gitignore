@@ -1,5 +1,29 @@
-(button_styles_12345.css is a source file, so no ignores needed)
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-```css
+# Tests
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
 
+# Environment
+.venv/
+venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
