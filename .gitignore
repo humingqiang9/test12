@@ -1,14 +1,13 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+*.plc
+*.plx
+*.pmc
+*.pbc
 
 # Dependencies
-target/
-.gradle/
-build/
+lib/
+local/
 
 # Logs and temp files
 *.log
@@ -18,30 +17,35 @@ build/
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
+# Perl-specific
+blib/
+Makefile
+*.o
+*.a
 *.so
-*.egg-info/
-.eggs/
+*.dll
+*.exe
+*.out
+*.obj
 
-# Java specific
-*.jar
-*.war
-*.ear
-.DS_Store
-Thumbs.db
+# Coverage and testing
+cover_db/
+*.gcov
+*.profraw
+*.profdata
+
+# Distribution
+dist/
+build/
+_Darwin/
+_Linux/
+_Win32/
 ```
