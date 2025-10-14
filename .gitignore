@@ -1,4 +1,9 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# Temp files
+*.tmp
+*.temp
+tmp.*
+
+# Build artifacts
+*.thrift
 ```
