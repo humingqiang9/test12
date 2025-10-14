@@ -1,1 +1,44 @@
-Nothing to output - the added file 'rotating_animation_xyz789.css' is a source code file that should not be ignored.
+```
+# Configuration and deployment files
+*.yaml
+*.yml
+
+# Kubernetes/Deployment artifacts
+*.yaml
+*.yml
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+target/
+*.so
+*.dll
+*.exe
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
+```
