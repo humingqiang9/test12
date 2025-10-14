@@ -1,6 +1,66 @@
 ```
-# PowerShell/Windows specific
-*.ps1~
-*.psd1~
-*.psm1~
+# Elixir specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+deps/
+cover/
+.erlang.cookie
+
+# Dependencies
+mix.lock
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build artifacts
+dist/
+build/
+target/
+*.o
+*.obj
+*.out
+
+# Python artifacts (if any mixed)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node artifacts (if any mixed)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Gradle
+.gradle/
+build/
+
+# MyPy
+.mypy_cache/
+.pytest_cache/
 ```
