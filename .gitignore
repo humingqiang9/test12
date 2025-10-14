@@ -1,12 +1,17 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
+*.class
+*.jar
+*.war
+*.ear
+*.scala_bak
+*.sc_bak
 
 # Dependencies
-cpanfile/
-local/
+target/
+lib_managed/
+project/target/
+*.lock
 
 # Logs and temp files
 *.log
@@ -17,14 +22,12 @@ local/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
 
-# Coverage and testing
-.coverage
+# Coverage reports
 coverage/
 htmlcov/
-.nyc_output/
+*.coverage
 ```
