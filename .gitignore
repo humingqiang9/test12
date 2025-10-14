@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.java) without any build artifacts, dependencies, or temporary files.
+(service_config_2847.yaml is a config file, not a build artifact or temp file, so it should not be ignored)
